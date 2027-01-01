@@ -265,7 +265,6 @@ h3 {
 .section-head p,
 .card p,
 .about-grid p,
-.steps p,
 .cta-band p {
   color: var(--muted);
 }
@@ -312,6 +311,10 @@ h3 {
   font-size: 1.3rem;
 }
 
+.card-icon svg {
+  display: block;
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: 1.3fr 0.7fr;
@@ -328,33 +331,6 @@ h3 {
 
 .stat {
   margin: 0.7rem 0;
-}
-
-.steps {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.25rem;
-}
-
-.steps li {
-  background: var(--bg-alt);
-  border-radius: var(--radius);
-  padding: 1.4rem;
-  border: 1px solid var(--line);
-}
-
-.steps span {
-  display: inline-grid;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  background: var(--yellow);
-  font-weight: 700;
-  margin-bottom: 0.8rem;
 }
 
 .cta-band {
@@ -439,7 +415,6 @@ h3 {
   .hero-grid,
   .card-grid,
   .about-grid,
-  .steps,
   .cta-inner {
     grid-template-columns: 1fr;
     display: grid;
