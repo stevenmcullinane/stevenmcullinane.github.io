@@ -59,7 +59,7 @@ function loadEvent(key) {
   })
   Cal.ns[key]('ui', {
     theme: 'light',
-    styles: { branding: { brandColor: '#6f8f78' } },
+    styles: { branding: { brandColor: '#4f7d58' } },
     hideEventTypeDetails: false,
     layout: 'month_view',
   })

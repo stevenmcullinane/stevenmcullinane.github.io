@@ -5,9 +5,9 @@
   --muted: #5a6158;
   --line: #d9ddd4;
   --card: #f7f6f1;
-  --accent: #6f8f78;
+  --accent: #4f7d58;
   --accent-ink: #f7f8f5;
-  --highlight: #c9d4b8;
+  --highlight: #b7d56a;
   --cta: #243028;
   --shadow: 0 18px 40px rgba(28, 33, 28, 0.08);
   --radius: 22px;
@@ -281,8 +281,8 @@ h3 {
   left: 0;
   right: 0;
   bottom: 0.08em;
-  height: 0.28em;
-  background: rgba(111, 143, 120, 0.4);
+  height: 0.34em;
+  background: rgba(183, 213, 106, 0.92);
   z-index: -1;
   border-radius: 999px;
 }
