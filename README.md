@@ -2,7 +2,7 @@
 
 Static tutoring page for Dr. Steven Cullinane. Vite + vanilla HTML/CSS/JS. No backend.
 
-Live: https://stevenmcullinane.github.io/
+Live: https://drctutor.com/
 
 ## Local
 
@@ -17,7 +17,19 @@ Then open the URL Vite prints (usually `http://localhost:5173`). Booking page: `
 
 This is the GitHub user site repo. It publishes with GitHub Actions (`.github/workflows/deploy.yml`) on push to `main`.
 
-Then enable **Enforce HTTPS** in Pages settings after the certificate is issued.
+Custom domain: `drctutor.com` (`CNAME` + `public/CNAME`).
+
+GoDaddy DNS for the apex and `www`:
+
+| Type | Name | Value |
+| --- | --- | --- |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `stevenmcullinane.github.io` |
+
+Remove GoDaddy parking/forwarding first. After DNS resolves, enable **Enforce HTTPS** in Pages settings.
 
 ## Edit copy
 
