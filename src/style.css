@@ -127,6 +127,35 @@ a {
   color: var(--ink);
 }
 
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+}
+
+.btn-light-secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.book-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+}
+
+.book-choices .btn {
+  cursor: pointer;
+}
+
+.book-choices .btn.is-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
 .text-link {
   font-weight: 700;
   text-underline-offset: 0.2em;
@@ -375,6 +404,11 @@ h3 {
   border-radius: var(--radius);
 }
 
+.cal-panel[hidden],
+.cal-fallback a[hidden] {
+  display: none;
+}
+
 .cal-fallback {
   margin-top: 1rem;
   color: var(--muted);
@@ -417,5 +451,9 @@ h3 {
 
   .cta-inner {
     justify-items: start;
+  }
+
+  .site-nav .btn {
+    width: 100%;
   }
 }

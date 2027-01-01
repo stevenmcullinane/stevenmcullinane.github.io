@@ -1,4 +1,13 @@
-const CAL_LINK = 'chris-f-vbm-xqffki/test-tutor-link'
+const EVENTS = {
+  consult: {
+    calLink: 'steven-cullinane-zynyth/initial-consultation',
+    selector: '#cal-consult',
+  },
+  session: {
+    calLink: 'steven-cullinane-zynyth/hour-session',
+    selector: '#cal-session',
+  },
+}
 
 ;(function (C, A, L) {
   let p = function (a, ar) {
@@ -33,15 +42,62 @@ const CAL_LINK = 'chris-f-vbm-xqffki/test-tutor-link'
     }
 })(window, 'https://app.cal.com/embed/embed.js', 'init')
 
-Cal('init', { origin: 'https://cal.com' })
-Cal('inline', {
-  elementOrSelector: '#my-cal-inline',
-  calLink: CAL_LINK,
-  config: { layout: 'month_view' },
+const loaded = new Set()
+
+function currentEvent() {
+  return location.hash === '#session' ? 'session' : 'consult'
+}
+
+function loadEvent(key) {
+  if (loaded.has(key)) return
+  const event = EVENTS[key]
+  Cal('init', key, { origin: 'https://cal.com' })
+  Cal.ns[key]('inline', {
+    elementOrSelector: event.selector,
+    calLink: event.calLink,
+    config: { layout: 'month_view' },
+  })
+  Cal.ns[key]('ui', {
+    theme: 'light',
+    styles: { branding: { brandColor: '#2eb7d4' } },
+    hideEventTypeDetails: false,
+    layout: 'month_view',
+  })
+  loaded.add(key)
+}
+
+function showEvent(key) {
+  const next = EVENTS[key] ? key : 'consult'
+
+  document.querySelectorAll('[data-event]').forEach((button) => {
+    const active = button.dataset.event === next
+    button.classList.toggle('is-active', active)
+    button.setAttribute('aria-pressed', String(active))
+  })
+
+  document.querySelectorAll('.cal-panel').forEach((panel) => {
+    panel.hidden = panel.dataset.calPanel !== next
+  })
+
+  document.querySelectorAll('[data-fallback]').forEach((link) => {
+    link.hidden = link.dataset.fallback !== next
+  })
+
+  loadEvent(next)
+}
+
+document.querySelectorAll('[data-event]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const key = button.dataset.event
+    if (location.hash !== `#${key}`) {
+      history.replaceState(null, '', `#${key}`)
+    }
+    showEvent(key)
+  })
 })
-Cal('ui', {
-  theme: 'light',
-  styles: { branding: { brandColor: '#2eb7d4' } },
-  hideEventTypeDetails: false,
-  layout: 'month_view',
+
+window.addEventListener('hashchange', () => {
+  showEvent(currentEvent())
 })
+
+showEvent(currentEvent())
