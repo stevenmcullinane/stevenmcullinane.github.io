@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 
-// Relative base works on localhost, GitHub Pages, and drctutor.com.
+// Relative base works on localhost and GitHub Pages project URLs.
 export default defineConfig({
   base: './',
   build: {

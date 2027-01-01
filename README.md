@@ -2,8 +2,9 @@
 
 Static tutoring page for Dr. Steven Cullinane. Vite + vanilla HTML/CSS/JS. No backend.
 
-Live domain: [drctutor.com](https://drctutor.com)
 Repo: [stevenmcullinane/drctutor.github.io](https://github.com/stevenmcullinane/drctutor.github.io)
+
+Live: [https://stevenmcullinane.github.io/drctutor.github.io/](https://stevenmcullinane.github.io/drctutor.github.io/)
 
 Booking is embedded inline on `book.html` via Cal.com:
 https://cal.com/chris-f-vbm-xqffki/test-tutor-link
@@ -23,11 +24,16 @@ Then open the URL Vite prints (usually `http://localhost:5173`). Booking page: `
 
 This repo publishes with GitHub Actions (`.github/workflows/deploy.yml`) on push to `main`.
 
-Repo **Settings → Pages → Source: GitHub Actions**. Custom domain: `drctutor.com`.
+Repo **Settings → Pages → Source: GitHub Actions**.
 
-## DNS for drctutor.com
+`http://drctutor.github.io/` only works if a GitHub user or org named `drctutor` owns a repo named `drctutor.github.io`. This repo is under `stevenmcullinane`, so Pages serves it as a project site.
 
-At the registrar, point the apex at GitHub Pages:
+<!-- Custom domain later:
+Live domain: https://drctutor.com
+Repo Settings → Pages → Custom domain: drctutor.com
+Add public/CNAME containing: drctutor.com
+
+DNS for drctutor.com:
 
 | Type | Name | Value |
 | --- | --- | --- |
@@ -41,7 +47,8 @@ At the registrar, point the apex at GitHub Pages:
 | AAAA | `@` | `2606:50c0:8003::153` |
 | CNAME | `www` | `stevenmcullinane.github.io` |
 
-Then enable **Enforce HTTPS** in Pages settings after the certificate is issued.
+Then enable Enforce HTTPS in Pages settings after the certificate is issued.
+-->
 
 ## Edit copy
 
