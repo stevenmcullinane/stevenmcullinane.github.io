@@ -149,6 +149,9 @@ a {
 
 .book-choices .btn {
   cursor: pointer;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
 }
 
 .book-choices .btn.is-active {
