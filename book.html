@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a lesson — Dr. Steven Cullinane</title>
+    <meta
+      name="description"
+      content="Book a lesson with Dr. Steven Cullinane. Grades 10, 11, and 12."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="./index.html">Dr. Cullinane</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="./index.html#help">Lessons</a>
+          <a href="./index.html#about">About</a>
+          <a href="./index.html#how">How it works</a>
+          <a class="btn btn-small" href="./book.html">Book a lesson</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section book-page">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Grades 10, 11, and 12</p>
+            <h1>Book a lesson</h1>
+            <p>
+              Pick a time below. Confirmation is instant. Prefer email?
+              <a href="mailto:scullinane@svanj.org">scullinane@svanj.org</a>
+            </p>
+          </div>
+          <div id="my-cal-inline" class="cal-embed"></div>
+          <p class="cal-fallback">
+            Calendar not loading?
+            <a
+              href="https://cal.com/chris-f-vbm-xqffki/test-tutor-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open the booking page</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Dr. Steven Cullinane</p>
+        <div class="footer-links">
+          <a href="./index.html">Home</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script type="module" src="./src/cal-embed.js"></script>
+  </body>
+</html>
