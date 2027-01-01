@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Then open the URL Vite prints (usually `http://localhost:5173`). Booking page: `/book.html`.
+Then open the URL Vite prints (usually `http://localhost:5173`). Booking page: `/book/`.
 
 ## GitHub Pages
 
@@ -34,3 +34,5 @@ Remove GoDaddy parking/forwarding first. After DNS resolves, enable **Enforce HT
 ## Edit copy
 
 Subjects and bio live in `index.html`. Cal event slugs are in `src/cal-embed.js`.
+
+SEO files: `public/robots.txt`, `public/sitemap.xml`, `public/og-image.png`, and `public/fonts/`. After deploy, submit the sitemap in Google Search Console. Service pages live at `/ap-literature-tutoring/`, `/essay-writing-tutoring/`, `/sat-test-prep-tutoring/`, and `/high-school-english-tutoring/`.

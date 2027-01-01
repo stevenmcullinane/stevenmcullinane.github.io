@@ -2,114 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Schedule — Dr. Steven Cullinane</title>
-    <meta
-      name="description"
-      content="Schedule a consultation or tutoring session with Dr. Steven Cullinane. Grades 10, 11, and 12."
-    />
-    <link rel="canonical" href="https://drctutor.com/book.html" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./src/style.css" />
+    <meta http-equiv="refresh" content="0; url=./book/" />
+    <link rel="canonical" href="https://drctutor.com/book/" />
+    <title>Schedule English Tutoring | Dr. Steven Cullinane</title>
+    <script>
+      location.replace("./book/" + location.hash)
+    </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="logo" href="./index.html">Dr. Cullinane</a>
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-        >
-          Menu
-        </button>
-        <nav id="site-nav" class="site-nav" aria-label="Primary">
-          <a href="./index.html#help">Instruction</a>
-          <a href="./index.html#about">About</a>
-          <a class="btn btn-small" href="./book.html#consult">Consultation</a>
-          <a class="btn btn-small btn-secondary" href="./book.html#session"
-            >Schedule session</a
-          >
-        </nav>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="section book-page">
-        <div class="wrap">
-          <div class="section-head">
-            <p class="eyebrow">Grades 10, 11, and 12</p>
-            <h1>Schedule a time</h1>
-            <p>
-              Begin with a complimentary 15-minute consultation, or book a
-              60-minute tutoring session. Confirmation is immediate.
-            </p>
-          </div>
-          <div class="book-choices">
-            <button
-              class="btn is-active"
-              type="button"
-              data-event="consult"
-              aria-pressed="true"
-            >
-              Free consultation
-            </button>
-            <button
-              class="btn"
-              type="button"
-              data-event="session"
-              aria-pressed="false"
-            >
-              Paid tutoring session
-            </button>
-          </div>
-          <div class="cal-panel" data-cal-panel="consult">
-            <div id="cal-consult" class="cal-embed"></div>
-          </div>
-          <div class="cal-panel" data-cal-panel="session" hidden>
-            <div id="cal-session" class="cal-embed"></div>
-          </div>
-          <p class="cal-fallback">
-            If the calendar does not load,
-            <a
-              data-fallback="consult"
-              href="https://cal.com/steven-cullinane-zynyth/initial-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              >open the consultation page</a
-            >
-            <a
-              data-fallback="session"
-              href="https://cal.com/steven-cullinane-zynyth/hour-session"
-              target="_blank"
-              rel="noopener noreferrer"
-              hidden
-              >open the session page</a
-            >
-          </p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="wrap footer-inner">
-        <p>© <span id="year"></span> Dr. Steven Cullinane</p>
-        <div class="footer-links">
-          <a href="./index.html">Home</a>
-        </div>
-      </div>
-    </footer>
-
-    <script type="module" src="./src/main.js"></script>
-    <script type="module" src="./src/cal-embed.js"></script>
+    <p><a href="./book/">Continue to the scheduling page</a></p>
   </body>
 </html>
